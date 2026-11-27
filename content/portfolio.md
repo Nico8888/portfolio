@@ -10,11 +10,12 @@
 
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
+1. AMENTERR-3, développement d'un projet d'aménagement du territoire.
+2. DURAMODEVIE-6, transformation de concept théoriques en stratégies et recommandations concrètes.
+3. GEOGECON-1, analyse de l'organisation spatiale des activités économiques.
 4. 
 5. 
+6. 
 
 ---
 
