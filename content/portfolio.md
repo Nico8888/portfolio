@@ -10,13 +10,16 @@
 1. AMENTERR-3, développement d'un projet d'aménagement du territoire.
 2. DURAMODEVIE-6, transformation de concepts théoriques en stratégies et recommandations concrètes.
 3. GEOGECON-1, analyse de l'organisation spatiale des activités économiques.
+4. POPUCROI-1, analyse des principales dynamiques géographiques.
+5. GEOGURBA-3, Comprendre la ville comme un système complexe.
 
-### Compétences développées hors de mon cursus universitaire, dans le cadre de mon engagement associatif.
-4. Association Pan Structure, conception et test de blocs d'escalade.
-5. Association Pan Structure, gestion de la communication digitale et associative.
+### Compétences développées hors de mon cursus universitaire, dans le cadre de mon engagement associatif au sein du comité de Panstructure.
+6. Association Pan Structure, co-responsable de l'ouverture des blocs.
+7. Association Pan Structure, responsable de la communication.
+8. Association Pan Structure, gestion et organisation d'événements diverses.
 
 
-## 2. Quatre de ces cinq, avec leur preuve
+## 2. Quatre de ces compétences, avec leur preuve
 
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Support et lien vers la preuve | 
@@ -27,5 +30,6 @@
 | 4. Association Pan Structure, conception et test de blocs d'escalade.  | Ouverture du Psychobloc des Bains des Pâquis depuis trois ans, c'est un travail d'équipe dans un environnement difficile (sur le Léman), impliquant des contraintes techniques. | Conception de blocs avec des mouvements variés et adaptés aux différents niveaux de pratique des utilisateurs, tout en tenant compte des contraintes techniques et de sécurité liées à la pratique de l'escalade au-dessus de l'eau. |[Photographie 1](./Ouverture_Psychobloc_mai2026_1.JPG) – [Photographie 2](./Ouverture_Psychobloc_mai2026_2.JPG) |
 ---
 ### Lien utile pour comprendre les références des compétences:
-*Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
+*Arbre des connaissances, état au 21 octobre 2026 - [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
+*Site web de Panstructure, état au 4 décembre 2026 - https://panstructure.ch *
 
